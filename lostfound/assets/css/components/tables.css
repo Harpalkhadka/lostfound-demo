@@ -1,0 +1,27 @@
+/* ==========================================
+   TABLES
+========================================== */
+
+table{
+    width:100%;
+    background:white;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:var(--shadow-sm);
+}
+
+table th{
+    background:var(--primary);
+    color:white;
+    padding:14px;
+}
+
+table td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+table tr:hover{
+    background:#f8f8f8;
+}

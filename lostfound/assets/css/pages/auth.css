@@ -1,0 +1,21 @@
+/* ==========================================
+   LOGIN & REGISTER
+========================================== */
+
+.auth-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#eef2ff;
+}
+
+.auth-box p{
+    text-align:center;
+    margin-top:15px;
+}
+
+.auth-box a{
+    color:var(--primary);
+    font-weight:bold;
+}

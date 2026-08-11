@@ -1,0 +1,67 @@
+/* =====================================
+   MAIN LAYOUT
+===================================== */
+
+.main{
+
+    margin-left:240px;
+
+    padding:25px;
+
+}
+
+/* =====================================
+   DASHBOARD CARDS
+===================================== */
+
+.cards{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.card{
+
+    flex:1;
+
+    min-width:220px;
+
+    background:var(--white);
+
+    padding:25px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h2{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    font-size:34px;
+
+    font-weight:bold;
+
+}
